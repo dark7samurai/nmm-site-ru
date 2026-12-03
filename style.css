@@ -1,0 +1,43 @@
+/* ЭВМ-МАНУФАКТУРА / Neuro Mainframe Manufactory — минималистичный каркас */
+:root{
+  --bg:#0a0a0a; --fg:#f2f2f2; --dim:#9a9a9a; --line:#2e2e2e; --accent:#f2f2f2;
+}
+[data-theme="light"]{ --bg:#f7f7f5; --fg:#111; --dim:#5a5a5a; --line:#d8d8d5; --accent:#111; }
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:'Courier Prime','PT Mono','Courier New',monospace;
+  font-size:16px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+a{ color:var(--fg); text-decoration:none; border-bottom:1px solid var(--dim); }
+a:hover{ border-bottom-color:var(--fg); }
+.muted{ color:var(--dim); }
+header{ border-bottom:1px solid var(--line); }
+.top{ display:flex; align-items:center; justify-content:space-between; padding:18px 0; gap:16px; flex-wrap:wrap; }
+.mark{ font-weight:700; letter-spacing:2px; }
+.lang a, .lang button{ margin-left:14px; }
+button{ background:none; border:1px solid var(--line); color:var(--fg);
+  font-family:inherit; font-size:13px; padding:4px 10px; cursor:pointer; }
+button:hover{ border-color:var(--fg); }
+.hero{ padding:72px 0 56px; }
+.hero svg.logo{ width:min(300px,72vw); height:auto; display:block; margin-bottom:40px; }
+h1{ font-size:clamp(26px,5vw,40px); letter-spacing:3px; font-weight:700; }
+h1 .en-sub{ display:block; font-size:clamp(13px,2.4vw,17px); letter-spacing:4px; color:var(--dim); margin-top:10px; font-weight:400; }
+.motto{ margin-top:28px; font-style:italic; letter-spacing:5px; color:var(--dim); }
+.cursor::after{ content:'_'; animation:blink 1.1s steps(1) infinite; }
+@keyframes blink{ 50%{ opacity:0; } }
+section{ padding:48px 0; border-top:1px solid var(--line); }
+h2{ font-size:15px; letter-spacing:3px; color:var(--dim); margin-bottom:26px; font-weight:400; }
+h2::before{ content:'> '; }
+.project{ padding:14px 0; border-bottom:1px dashed var(--line); }
+.project:last-child{ border-bottom:none; }
+.project b{ letter-spacing:1px; }
+.roles{ list-style:none; }
+.roles li{ padding:10px 0; border-bottom:1px dashed var(--line); }
+.roles li:last-child{ border-bottom:none; }
+.roles b{ display:block; letter-spacing:1px; }
+footer{ border-top:1px solid var(--line); padding:26px 0 48px; font-size:13px; color:var(--dim); }
+footer .fine{ margin-top:8px; letter-spacing:1px; }
