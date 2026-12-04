@@ -22,8 +22,9 @@ header{ border-bottom:1px solid var(--line); }
 button{ background:none; border:1px solid var(--line); color:var(--fg);
   font-family:inherit; font-size:13px; padding:4px 10px; cursor:pointer; }
 button:hover{ border-color:var(--fg); }
-.hero{ padding:72px 0 56px; }
-.hero svg.logo{ width:min(300px,72vw); height:auto; display:block; margin-bottom:40px; }
+.hero{ padding:52px 0 44px; display:flex; align-items:center; gap:36px; flex-wrap:wrap; }
+.hero svg.logo{ width:min(104px,26vw); height:auto; display:block; margin:0; flex:0 0 auto; }
+.hero-text{ flex:1 1 280px; min-width:250px; }
 h1{ font-size:clamp(26px,5vw,40px); letter-spacing:3px; font-weight:700; }
 h1 .en-sub{ display:block; font-size:clamp(13px,2.4vw,17px); letter-spacing:4px; color:var(--dim); margin-top:10px; font-weight:400; }
 .motto{ margin-top:28px; font-style:italic; letter-spacing:5px; color:var(--dim); }
