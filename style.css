@@ -7,7 +7,7 @@
 html{ scroll-behavior:smooth; }
 body{
   background:var(--bg); color:var(--fg);
-  font-family:'Courier Prime','PT Mono','Courier New',monospace;
+  font-family:'PT Mono','Courier Prime','Courier New',monospace;
   font-size:16px; line-height:1.65;
   -webkit-font-smoothing:antialiased;
 }
