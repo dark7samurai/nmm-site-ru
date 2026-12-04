@@ -25,7 +25,7 @@ button:hover{ border-color:var(--fg); }
 .hero{ padding:52px 0 44px; display:flex; align-items:center; gap:36px; flex-wrap:wrap; }
 .hero-logo{ flex:0 0 auto; display:flex; flex-direction:column; align-items:center; gap:10px; }
 .hero-logo svg.logo{ width:min(104px,26vw); height:auto; display:block; margin:0; }
-.logo-caption{ font-size:10px; letter-spacing:1px; color:var(--dim); text-align:center; white-space:nowrap; }
+.logo-caption{ font-size:10px; letter-spacing:1px; color:var(--dim); text-align:center; }
 .hero-text{ flex:1 1 280px; min-width:250px; }
 h1{ font-size:clamp(26px,5vw,40px); letter-spacing:3px; font-weight:700; }
 h1 .en-sub{ display:block; font-size:clamp(13px,2.4vw,17px); letter-spacing:4px; color:var(--dim); margin-top:10px; font-weight:400; }
